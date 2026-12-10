@@ -27,4 +27,4 @@ Add a new object to the `projects` array in `data/portfolio.json` with `title`, 
 ## Screenshots
 | Desktop | Mobile |
 |---|---|
-| ![Desktop view of the portfolio](screenshots/desktop.png) | ![Mobile view of the portfolio](screenshots/mobile.png) |
+| ![Desktop view of the portfolio](images/desktop.png) | ![Mobile view of the portfolio](images/mobile.png) |
