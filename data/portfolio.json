@@ -1,0 +1,123 @@
+{
+  "personalInfo": {
+    "fullName": "Welbert R. Banua",
+    "role": "IT Student",
+    "tagline": "I'm learning to build websites with HTML, CSS, JavaScript, and PHP.",
+    "profileImage": "images/profile.jpg",
+    "profileImageAlt": "Portrait of Welbert R. Banua",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "email": "welbertbanua@gmail.com",
+    "about": [
+      "I'm a second-year Bachelor of Science in Information Technology student at Caraga State University.",
+      "So far I have built a chess board with HTML and CSS, a calculator with JavaScript, and a PHP class activity. I enjoy seeing how the front end and the back end of a website fit together.",
+      "I want to keep practicing by building small projects and learning more about web development."
+    ],
+    "interests": [
+      "Web development",
+      "Open source",
+      "Problem solving"
+    ],
+    "goals": "My goal is to grow into a web developer by building more projects and sharing them on GitHub."
+  },
+  "socialLinks": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/welbertbanua"
+    },
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/welbertrayponbanua"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        "PHP",
+        "MySQL",
+        "PDO"
+      ]
+    },
+    {
+      "category": "Tools",
+      "items": [
+        "Git",
+        "GitHub",
+        "VS Code"
+      ]
+    },
+    {
+      "category": "Concepts",
+      "items": [
+        "Responsive design",
+        "Accessibility",
+        "JSON"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology (BSIT)",
+      "years": "2nd Year",
+      "description": "Second-year BSIT student. My coursework so far includes front-end web development with HTML, CSS, and JavaScript, and an introduction to PHP."
+    },
+    {
+      "institution": "Merchant Marine Academy of Caraga Inc.",
+      "program": "Senior High School (STEM)",
+      "description": "Graduated with honors in the Science, Technology, Engineering and Mathematics (STEM) strand.",
+      "years": "2022 – 2023"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Chess Board",
+      "description": "A frontend practice project: an 8x8 chess board built with only HTML and CSS, no JavaScript. I worked on the layout and the alternating light and dark squares. Class exercise.",
+      "image": "images/project1.jpg",
+      "imageAlt": "Chess board built with HTML and CSS, showing all black and white pieces in their starting positions",
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "link": "https://github.com/welbertbanua/Chessboard",
+      "demo": "https://welbertbanua.github.io/Chessboard/"
+    },
+    {
+      "title": "Calculator",
+      "description": "A working calculator. HTML and CSS build and style the buttons and display, and JavaScript handles the button clicks and calculations. Class exercise.",
+      "image": "images/project2.jpg",
+      "imageAlt": "Calculator with a dark body, orange operator buttons, and a display showing 0",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "link": "https://github.com/welbertbanua/CALCULATOR",
+      "demo": "https://welbertbanua.github.io/CALCULATOR/"
+    },
+    {
+      "title": "Student Records API",
+      "description": "A REST-style API built with PHP and PDO that stores student records in a MySQL database. It supports create, read, update, and delete using JSON, with server-side validation and prepared statements. Class activity for IT 110.",
+      "image": "images/project3.jpg",
+      "imageAlt": "phpMyAdmin table of student records with columns for name, program, year level, and timestamps",
+      "technologies": [
+        "PHP",
+        "MySQL",
+        "JSON"
+      ],
+      "link": "https://github.com/welbertbanua/student-API"
+    }
+  ],
+  "footer": {
+    "text": "Built with HTML, CSS, and JavaScript."
+  }
+}
