@@ -110,7 +110,7 @@ function renderProjects(projects) {
 
     const image = makeElement('img');
     image.src = project.image;
-    image.alt = project.imageAlt;
+    image.alt = project.imageAlt || project.title;
     image.loading = 'lazy';
     image.width = 640;
     image.height = 400;
